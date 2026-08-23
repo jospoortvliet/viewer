@@ -40,10 +40,10 @@ This file is generated from multiple sources. Included packages:
 	- version: 7.4.47
 	- license: Apache-2.0
 - @nextcloud/auth
-	- version: 2.5.3
+	- version: 2.6.0
 	- license: GPL-3.0-or-later
 - @nextcloud/axios
-	- version: 2.5.2
+	- version: 2.6.0
 	- license: GPL-3.0-or-later
 - @nextcloud/browser-storage
 	- version: 0.5.0
@@ -85,7 +85,7 @@ This file is generated from multiple sources. Included packages:
 	- version: 0.4.0
 	- license: GPL-3.0-or-later
 - @nextcloud/vue
-	- version: 8.37.0
+	- version: 8.40.0
 	- license: AGPL-3.0-or-later
 - @nextcloud/vue
 	- version: 9.6.0
@@ -112,7 +112,7 @@ This file is generated from multiple sources. Included packages:
 	- version: 14.2.1
 	- license: MIT
 - axios
-	- version: 1.15.0
+	- version: 1.19.0
 	- license: MIT
 - camelcase
 	- version: 8.0.0
@@ -121,7 +121,7 @@ This file is generated from multiple sources. Included packages:
 	- version: 2.2.0
 	- license: MIT
 - dompurify
-	- version: 3.4.0
+	- version: 3.4.14
 	- license: (MPL-2.0 OR Apache-2.0)
 - escape-html
 	- version: 1.0.3
@@ -136,7 +136,7 @@ This file is generated from multiple sources. Included packages:
 	- version: 7.7.2
 	- license: ISC
 - tabbable
-	- version: 6.4.0
+	- version: 6.5.0
 	- license: MIT
 - toastify-js
 	- version: 1.12.0
@@ -148,7 +148,7 @@ This file is generated from multiple sources. Included packages:
 	- version: 6.0.0-dev.0
 	- license: AGPL-3.0-or-later
 - vite
-	- version: 7.3.2
+	- version: 7.3.6
 	- license: MIT
 - vite-plugin-node-polyfills
 	- version: 0.24.0
